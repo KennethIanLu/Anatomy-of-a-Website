@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS  would be implemeted later-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap-utilities.min.css">
+   
+
+
+    <link rel="stylesheet" href="assets/css/styles.css">   
+    <title>Home Page</title>
+</head>
+
+
+<body>
+    <nav class="desktop">
+        <ul>
+       
+        <li><a href="#welcome" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder.png" alt="Welcome Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder.png" alt="Welcome Open" class="open-icon">
+        <span>Welcome</span>
+        </a></li>
+
+
+        <li><a href="#whatsawebsiteFolder" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder-Blue.png" alt="What's a Website? Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder-Blue.png" alt="What's a Website? Open" class="open-icon">
+            <span>What's a Website</span>
+        </a></li>
+
+
+        <li><a href="#htmlFolder" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder-Purple.png" alt="HTML Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder-Purple.png" alt="HTML Open" class="open-icon">
+            <span>HTML</span>
+        </a></li>
+
+
+        <li><a href="#cssFolder" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder.png" alt="CSS Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder.png" alt="CSS Open" class="open-icon">
+            <span>CSS</span>
+        </a></li>
+
+
+        <li><a href="#javascriptFolder" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder-Blue.png" alt="JavaScript Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder-Blue.png" alt="JavaScript Open" class="open-icon">
+            <span>Java Script</span>
+        </a></li>
+
+
+        <li><a href="#aboutFolder" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseFolder-Purple.png" alt="About Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenFolder-Purple.png" alt="About Open" class="open-icon">
+            <span>About</span>
+        </a></li>
+
+
+
+
+        <li><a href="#recycleBin" class="desktop-icon-link centered-group">
+            <img src="assets/images/Retro-RecycleBin.png" alt="Recycling Bin" class="icon solid fa-folder">
+            <span>Recycle Bin</span>
+        </a></li>
+
+
+        <li><a href="#myComputer" class="desktop-icon-link">
+            <img src="assets/images/Retro-ClosePuter.png" alt="My Computer Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenPuter.png" alt="My Computer Open" class="open-icon">
+            <span>My Machine</span>
+        </a></li> 
+
+        <li>
+            <a href="#notepadApp" class="desktop-icon-link">
+            <img src="assets/images/Retro-CloseNotepad.png" alt="Notepad Closed" class="closed-icon">
+            <img src="assets/images/Retro-OpenNotepad.png" alt="Notepad Open" class="open-icon">
+            <span>Notepad</span>
+            </a>
+        </li>
+
+
+        </ul>
+    </nav>
+    
+
+    
+    <main>
+
+                <!-- Hidden reusable window template -->
+        <div id="windowTemplate" class="window hidden">
+        <div class="window-header" onmousedown="WindowManager.dragStart(event, this.parentElement)">
+            <span class="window-title">Window Title - Brewser T1.0.0</span>
+
+            <div class="window-controls">
+            <button onclick="WindowManager.minimize(this)">
+
+            <img src="assets/images/Retro-Minimize.png" aria-label="Minimize Window" alt="Minimize Icon">
+            </button>
+    
+            <button class="maximize-restore-toggle" onclick="WindowManager.maximize(this)">
+            <img src="assets/images/Retro-Maximize.png" aria-label="Maximize Window" alt="Maximize Icon" class="maximize-icon">
+            <img src="assets/images/Retro-Restore.png" aria-label=" Restore Window" alt="Restore Icon" class="restore-icon hidden"> 
+            </button>
+    
+            <button onclick="WindowManager.close(this)">
+            <img src="assets/images/Retro-Close.png" aria-label="Close Window" alt="Close Icon">
+            </button>
+
+            </div>
+        </div>
+
+        <div class="window-menu">
+            <a href="https://en.wikipedia.org/wiki/Computer_file" target="_blank">File</a>
+            <a href="https://en.wikipedia.org/wiki/Editing" target="_blank">Edit</a>
+            <a href="https://en.wikipedia.org/wiki/Pageview" target="_blank">View</a>
+            <a href="https://www.merriam-webster.com/dictionary/favorite" target="_blank">Favorites</a>
+            <a href="https://en.wikipedia.org/wiki/Tool" target="_blank"n>Tools</a>
+            <a href="#recycleBin" class="window-menu-link">Help</a>
+        </div>
+
+        <div class="window-body">
+            <h1>Window Title</h1>
+            <p>Default content here.</p>
+        </div>
+        
+        </div>
+
+
+                      
+
+
+
+
+        <section id="content-library" class="hidden">
+            
+         <!-- Default (Welcome) -->
+            <div id="welcome" class="content-block">
+                <h1>Welcome to Anatomy of a Website</h1>
+                <br>
+                <p>
+                    The objective of this web development project is to build an interactive static website
+                    that explains the core components of a modern web page, making HTML, CSS, and JavaScript
+                    more accessesible to beginners. Beyond serving as a learning tool, the project will showcase
+                    the team's understatanding of foundational web technologies through a GitHub-hosted site that
+                    demostrates skills in file management, client-side scripting, and responsive design.
+                </p>
+                <br>
+                <p>
+                    This website will function not onluy as an educational resource but also as a unique protfolio
+                    piece highlighting both technical expertise and innovative user experience.
+                <b>HTML</b>, <b>CSS</b>, and <b>JavaScript</b>.  
+                Click on the other folders to learn more!
+                </p>
+            </div>
+
+            <!-- What's a Website? Content -->
+            <div id="whatsawebsiteFolder" class="content-block">
+                <h1>What's a Website?</h1>
+                <p><em>This... is a website!</em></p><br>
+                <p>
+                    A website is like a digital "place" you visit on the internet using abrowser (like Chrome, Safari, or Edge).
+                    Just likea shop , a library, or a bulletin board in the real world, a website can hold different kinds of
+                    information—such as text, pictures, videos, or tools you can use.
+                </p><br>
+                <p>Each website has its own address (called a URL) that allows people to find and vsiit it online, whether it's
+                    for learning, shopping, socializing, or entertainment.
+                </p>
+              
+                <div class="container text-center my-4">
+                    <div class="row justify-content-center align-items-center">
+                        <div class="col-4 col-md-3">
+                        <img src="assets/images/html_5_icon.png" class="img-fluid" alt="HTML Icon">
+                        </div>
+                        <div class="col-4 col-md-3">
+                        <img src="assets/images/css-3.png" class="img-fluid" alt="CSS Icon">
+                        </div>
+                        <div class="col-4 col-md-3">
+                        <img src="assets/images/javascript-icon.webp" class="img-fluid" alt="JS Icon">
+                        </div>
+                    </div>
+                </div>
+                <p>A website page (or web page) is a single document on the internet that you can view in a web browser
+                    like Chrome, Firefox, or Safari. It's made up of different parts that work together to show you
+                    information and let you interact with it.
+                </p>
+                    <div class="my-4 text-center">
+                        <img src="assets/images/website-computerzen.png" alt="Computerzen Website" class="img-fluid custom-wide shadow rounded">
+                    </div>
+                <p>In simple terms:<br> THink of a website as abook and each webpage is like a page in that book.</p>
+                    <div class="my-4 text-center">
+                        <img src="assets/images/website-mircosoft-frontpage97.png" alt="Microsoft Front Page" class="img-fluid custom-wide rounded shadow">
+                    </div>
+                <div class="container my-5">
+                    <div class="row align-items-center">
+                    
+                        <div class="col-md-6 mb-4 mb-md-0">
+                        <p>
+                            Each web page usually has:<br>
+                            ◘ Text (like articles or product info)<br>
+                            ◘ Images (like photos or graphics)<br>
+                            ◘ Links (to other pages or sites)<br>
+                            ◘ Buttons (to click for actions)<br>
+                            ◘ Forms (to enter info like sign-ups)<br>
+                            ◘ Multimedia (like videos or audio)<br>
+                        </p>
+                        </div>
+                    
+                        <div class="col-md-6 text-center">
+                            <img src="assets/images/website-blank-url.png" alt="Basic Webpage Layout" class="img-fluid rounded shadow w-100">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="container my-5">
+                    <div class="row align-items-center">
+                
+                    <div class="col-md-6 text-center order-md-1 mb-4 mb-md-0">
+                        <img src="assets/images/website-yahoo-pages.jpg" 
+                            alt="Yahoo Webpages" 
+                            class="img-fluid rounded shadow w-100">
+                    </div>
+                   
+                    <div class="col-md-6 order-md-2">
+                    <p>
+                        Websites come in many forms and serve different purposes. Some are informational or
+                        educational, others are e-commerce sites, blogs, social media platforms, or news portals.
+                        (Shopify, n.d.; Wix, n.d.) Regardless of the type, they all aim to deliver content, services,
+                        or functionality to their users. The home page (or homepage) is usually the main entry that
+                        orients visitors and links to other relevant pages (Encyclopedia Britannica).
+                    </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HTML Content -->
+            <div id="htmlFolder" class="content-block">
+                <h1>Hypertext Markup Language</h1>  
+                <div class="container image-left">
+                    
+                    <div class="text-section">
+                        <p>
+                        <b>HTML (Hypertext Markup Language)</b> is basically the building blocks of a webpage
+                            It's like giving instructions to your computer on what should appear—such as titles,
+                            paragraphs, images, links, and more. Imagine it as the skeleton of a house. It doesn't
+                            make things coloful or stylish but it makes sure everything is in the right place so the
+                            website has structure and content. 
+                        </p>
+                    </div>
+                </div>   
+                <div class="container image-left">
+                    <div class="image-section">
+                        <img src="assets/images/html-microsoft-frontpage.png" alt="HTML sample code">
+                    </div>
+                    <div class="text-section">
+                        <p>
+                        <b>HTML</b> is the standard markup language used to create documents on the World Wide Web.
+                        It allows authors to structure content such as text, images, videso , and hyperlinks in a
+                        way web browsers can interpret and display. HTML uses a system of tags and elements to define the
+                        various parts of a webpage, such as headings, paragraphs, lists, links, and multimedia
+                        </p>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- CSS Content -->
+            <div id="cssFolder" class="content-block">
+                <h1>Cascading Style Sheets</h1>
+                 <div class="container image-left">
+                    <div class="image-section">
+                        <img src="assets/images/css sample 1.png" alt="HTML sample code">
+                    </div>
+                    <div class="text-section">
+                        <p>
+                        <b>Where websites find their style</b><br> 
+                        CSS [Cascading Style Sheets] is what makes a website look good. It controls the colors,
+                        fonts, layouts, and overall visual appearance. If HTML is the skeleton, CSS is the skin,
+                        clothes, and makeup that make the website attractive and user-friendly. It tells the browser 
+                        how each element should appear — whether it’s a big, bold heading, a pastel background, or 
+                        smooth button animation.
+                        </p>
+                    </div>
+                </div>
+                <h2>Anatomy of a CSS Rule</h1>
+                <div class="container vertical">
+                     <p>
+                    Here’s an example of how you can change the color of a heading and center it on the page using CSS:
+                </p>
+                <pre><code>
+                selector {
+                property: value;
+                property: value;
+                }
+                <br>
+                h1 {
+                color: #0078d7;
+                text-align: center;
+                }
+                </code></pre>
+                <p>
+                    This CSS rule targets the <code>&lt;h1&gt;</code> element, sets its color to a blue shade, and aligns the text to the center of the page.
+                </p>
+                </div>
+                <h2>How to Use CSS</h2>
+                <div class="container my-4">
+                        <h3>Inline CSS</h3>
+                        <pre><code>&lt;h1 style="color: blue;"&gt;Hello!&lt;/h1&gt;</code></pre>
+                        <p>Placed directly within an HTML element.</p>
+                        <br>
+                        <h3>Internal CSS</h3>
+                        <pre><code>&lt;style&gt;
+                            h1 {
+                                color: #0078d7;
+                                text-align: center;
+                            }
+                        &lt;/style&gt;
+                        </code></pre>
+                        <p>Placed inside the &lt;head&gt; of your HTML file.</p>
+                        <br>
+                        <h3>External CSS</h3>
+                        <pre><code>&lt;link rel="stylesheet" href="styles.css"&gt;
+                            /* In styles.css */
+                            h1 {
+                                color: #0078d7;
+                                text-align: center;
+                            }
+                    </code></pre>
+                        <p>Placed in a separate <code>.css</code> file and linked to your HTML.</p>
+                        <br>
+                        <p>External CSS is used by professionals for large websites because it separates design from structure</p>
+                </div>
+                <div class="container my-5">
+                <h3 class="mb-3 text-center">Common CSS Properties</h3>
+                    <table class="table table-bordered table-striped text-center align-middle">
+                        <thead class="table-primary">
+                        <tr>
+                            <th>Property</th>
+                            <th>Description</th>
+                            <th>Example</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><code>color</code></td>
+                            <td>Sets the text color of an element.</td>
+                            <td><code>color: blue;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>background-color</code></td>
+                            <td>Defines the background color of an element.</td>
+                            <td><code>background-color: lightgray;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>font-size</code></td>
+                            <td>Adjusts the size of the text.</td>
+                            <td><code>font-size: 18px;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>margin</code></td>
+                            <td>Adds space around the outside of an element.</td>
+                            <td><code>margin: 20px;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>padding</code></td>
+                            <td>Adds space inside the element, between the content and its border.</td>
+                            <td><code>padding: 10px;</code></td>
+                        </tr>
+                        <tr>
+                            <td><code>border</code></td>
+                            <td>Defines the border style, width, and color of an element.</td>
+                            <td><code>border: 2px solid black;</code></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="container my-5">
+                <h3 class="mb-4">Frameworks and Tools</h3>
+                    <p class="mb-3">
+                        To make CSS easier to use, developers often use frameworks and tools that provide pre-made styles,
+                        faster workflows, and maintainable code. Below are three of the most common ones:
+                    </p>
+
+                    <ul class="list-unstyled ms-3">
+                        <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-bootstrap-fill text-primary fs-4 me-3"></i>
+                        <div>
+                            <strong>Bootstrap</strong><br>
+                            Offers a responsive grid system, pre-built components, and utility classes that make designing
+                            modern web layouts faster and consistent.
+                        </div>
+                        </li>
+
+                        <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-lightning-fill text-info fs-4 me-3"></i>
+                        <div>
+                            <strong>Tailwind CSS</strong><br>
+                            A utility-first framework that lets you design directly in your HTML using predefined classes,
+                            allowing for faster and highly customizable layouts.
+                        </div>
+                        </li>
+
+                        <li class="mb-3 d-flex align-items-start">
+                        <i class="bi bi-filetype-sass text-danger fs-4 me-3"></i>
+                        <div>
+                            <strong>SCSS / SASS</strong><br>
+                            A CSS preprocessor that adds features like variables, nesting, and mixins—making your stylesheets
+                            cleaner, reusable, and easier to maintain.
+                        </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- JavaScript Content -->
+            <div id="javascriptFolder" class="content-block">
+                <h1>JavaScript</h1>
+                <p>Javascript [JS] is the programming language that adds interactivity to websites. It lets you make buttons clickable
+                    , forms dynamic, and content update without needing to reload the page. If HTML is the skeleton and CSS is the skin,
+                    JavaScript is the brain that makes everything work. WIthout JavaScript, a site is static—with it, a stie can react,
+                    calculate, validate input, and create engaging experiences for users.
+                </p>
+                    <div class="container py-5">
+                    <div class="row g-4 justify-content-center">
+                    
+                    <!-- LEFT PANEL -->
+                    <div class="col-md-5">
+                        <div class="card-custom">
+                        <h2>Sample Script</h2>
+
+                        <div class="code-box">
+                            &lt;button onclick="alert('Hello, World!')"&gt;Click me!&lt;/button&gt;
+                        </div>
+
+                        <div class="text-center mb-4">
+                            <div class="emoji">😊</div>
+                            <p class="fw-bold">When you click the button,<br>JavaScript runs and displays a pop-up message.</p>
+                        </div>
+
+                        <div class="text-center mb-4">
+                            <div class="emoji">💡</div>
+                            <p class="fw-bold">The onclick event is one of many ways<br>to make websites interactive!</p>
+                        </div>
+
+                        <p class="subtext">This is why modern web apps rely on JavaScript — it connects design and data.</p>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT PANEL -->
+                    <div class="col-md-5">
+                        <div class="card-custom">
+                        <h2>What JavaScript Can Do</h2>
+
+                        <div class="container">
+                            <div class="col-6 divider">
+                            <img src="https://cdn-icons-png.flaticon.com/512/4305/4305692.png" width="60" alt="">
+                            <h5 class="mt-2">Logic</h5>
+                            <p class="description">Handle calculations and conditions.</p>
+                            </div>
+                            <div class="col-6">
+                            <img src="https://cdn-icons-png.flaticon.com/512/9776/9776415.png" width="60" alt="">
+                            <h5 class="mt-2">Dynamic</h5>
+                            <p class="description">Update text, colors, and layouts instantly.</p>
+                            </div>
+
+                            <div class="col-6 divider mt-4">
+                            <img src="https://cdn-icons-png.flaticon.com/512/4715/4715095.png" width="60" alt="">
+                            <h5 class="mt-2">Interactivity</h5>
+                            <p class="description">Respond to user clicks, inputs, or scrolls.</p>
+                            </div>
+                            <div class="col-6 mt-4">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1540/1540333.png" width="60" alt="">
+                            <h5 class="mt-2">Communication</h5>
+                            <p class="description">Send or receive data from servers.</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    </div>
+                </div>
+                <div class="js-runs container my-5">
+                <h2 class="text-center fw-bold mb-4">Where JavaScript Runs</h2>
+                <div class="row align-items-start position-relative">
+                    <!-- Left Side: Client -->
+                    <div class="col-md-5 text-center">
+                    <img src="assets\images\www.jpg" alt="Browser Icon" class="img-fluid mb-3" style="max-width: 120px;">
+                    <h5><strong>In browsers (client-side)</strong></h5>
+                    <p>makes sites<br>interactive for users</p>
+                    </div>
+
+                    <!-- Center Divider -->
+                    <div class="col-md-2 text-center d-none d-md-block">
+                    <div class="notebook-divider mx-auto"></div>
+                    </div>
+
+                    <!-- Right Side: Server -->
+                    <div class="col-md-5 text-center">
+                    <img src="assets\images\server.png" alt="Server Icon" class="img-fluid mb-3" style="max-width: 120px;">
+                    <h5><strong>On servers (Node.js)</strong></h5>
+                    <p>handles data and<br>backend logic</p>
+                    </div>
+                </div>
+
+                <!-- Bottom Quote -->
+                <div class="text-center mt-4 position-relative">
+                    <div class="quote-box mx-auto p-3 rounded-3 shadow-sm">
+                        <img src="assets\images\lightbulb.png" alt="Server Icon" class="img-fluid mb-3" style="max-width: 120px;">
+
+                    
+                    <p class="mb-0">JavaScript is everywhere —<br>from websites to mobile apps to smart TVs!</p>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+                <!-- Notepad App -->
+                <div id="notepadApp" class="content-block">
+    
+                <div   div class="notepad-toolbar">
+                <button id="saveFileButton" onclick="NotepadModule.saveFile()">save as .txt</button>
+                </div>
+    
+                <textarea id="notepadTextArea"></textarea>
+    
+                </div>
+
+            <!-- Fun Extra: My Dog -->
+            <div id="aboutFolder" class="content-block">
+                <h1>Tea One</h1>
+                <p>This website was made by J.C.Cruz, C.J.Encillo, Q.Igdanes, K.I.Lu, and M.Y.Samaniego as a Web Systems and Technology project.</p>
+                <br>
+                <h3>Assets</h3>
+                <p>Icons - Handdrawn by Samaniego.</p>
+                <p>Font - Dogica by Roberto Mocci.</p>
+                <p>Cursor - Windows 95 - 98 Cursor by Microsoft.</p>
+            </div>
+
+
+            <div id="myComputer" class="content-block">
+                <h1>Fun Stuff</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum tempore nisi, aspernatur corporis id quisquam, eligendi incidunt qui atque vero asperiores blanditiis enim expedita sit et numquam odio aperiam quidem.</p>
+                <br>
+                <h3>Inspirations</h3>
+                <br>
+                <p><b>Windows 1.0 85, Windows 95, Windows XP</b></p>
+                <p>Initially, we were going for a very Retro theme... but we saw the mock-up and it <i>did not</i> look too appealing. Everything was much too grey. The team then decided on a combined approach, blending a clean-ish modern style with the blocky, fun, and loud retro aesthetic (much to the designer's delight— hey, that's me!) that breaks the 2020s trend of copy-paste, ultra-clean modern designs (not that it's bad but...).</p>
+                <br>
+                <p><b>Neubrutalism</b></p>
+                <p>Also known as <b>Neobrutalism or Neo Memphis</b>, this is a design aesthetic that originated in the late 2010s that focuses on breaking the traditional conventions of design by using unconventional visual elements, such as contrasting color palettes and grotesque typefaces.</p>
+                <br>
+                <p>Coined by Lin Duncan, Neubrutalism's namesake originates from the architectural movement Brutalism, which utilized unpainted concrete and geometric designs, favoring functionality over conventional aesthetic standards; Brutalism was minimalist, utilitarian, monochrome in nature.</p>
+                <br>
+                <p>Although Brutalism and Neubrutalism are very different visually, they both share the core value of breaking the conventions of design and create visuals in their most basic shapes and forms.</p>
+            </div>
+
+
+            <div id="recycleBin" class="content-block">
+                
+                <h3>Need Help?</h3>
+
+                <br>
+                <h5>Global Keyboard Shortcuts</h5>
+                <p>Please go into <b>Fullscreen Mode (F11)</b> to ensure that the shortcuts work.</p>
+                        <table style="width: 100%; border-collapse: collapse; margin-top: 10px; table-layout: fixed;">
+
+                 <thead>
+                        <tr style="border-bottom: 3px solid var(--shadow-color);">
+                             <th style="padding: 5px 0; text-align: left; width: 60%;">Action</th>
+                             <th style="padding: 5px 0; text-align: left; width: 40%;">Shortcut</th>
+                        </tr>
+                </thead>
+
+
+            <tbody>
+            <tr>
+               <td style="padding: 5px 0;">Minimize Window</td>
+               <td style="padding: 5px 0;"><strong>Ctrl + M</strong></td>
+            </tr>
+            <tr>
+              <td style="padding: 5px 0;">Close Active Window</td>
+              <td style="padding: 5px 0;"><strong>Ctrl + W</strong></td>
+          </tr>
+          <tr>
+             <td style="padding: 5px 0;">Cycle Active Window</td>
+             <td style="padding: 5px 0;"><strong>Ctrl + Tab</strong></td>
+          </tr>
+          <tr>
+               <td style="padding: 5px 0;">Open 'My Computer'</td>
+                <td style="padding: 5px 0;"><strong>Ctrl + T</strong></td>
+         </tr>
+         <tr>
+               <td style="padding: 5px 0;">Refresh/Reload Page</td>
+               <td style="padding: 5px 0;"><strong>Ctrl + R</strong></td>
+         </tr>
+        
+         <tr style="border-top: 2px solid var(--shadow-color);">
+              <td style="padding: 5px 0;">Navigate Focus</td>
+              <td style="padding: 5px 0;"><strong>Arrow Keys</strong></td>
+            </tr>
+            <tr>
+             <td style="padding: 5px 0;">Activate Focused Item</td>
+                <td style="padding: 5px 0;"><strong>Enter</strong> or <strong>Space</strong></td>
+         </tr>
+         </tbody>
+        </table>
+
+            <br>
+            <br>
+                <h5>Light/Dark Mode</h5>
+                <p>Click the <b>button beside the system tray</b> with the sun or moon icon to toggle light or dark mode.</p>
+                
+            </div>
+
+
+
+        </section>
+    </main>
+
+
+    <footer class="taskbar">
+        
+         <!-- Start button -->
+        <div class="start-button">
+            <button aria-label="Refresh Button">‎end‎</button>
+        </div>
+
+        <div id="task-buttons" class="task-buttons"></div>
+
+
+        <div class="theme-toggle-container">
+        <button id="theme-toggle-button" aria-label="Toggle Dark and Light Mode">‎ 🌙 ‎</button>
+        </div>
+
+        <!-- System tray -->
+        <div class="system-tray">
+        
+            <span class="lang" aria-label="Current System Language">EN</span>
+            <span> | </span>
+
+            <span id="currentDate" role="status" aria-live="polite"></span>
+            <span> | </span>
+            <span id="currentTime" role="status" aria-live="polite"></span>
+        </div>
+
+
+        
+
+
+
+    </footer>
+    
+    <!-- Bootstrap JS -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Your custom JS -->
+     <script src="assets/js/logger.js"></script>
+    <script src="assets/js/taskbarManager.js"></script>
+    <script src="assets/js/windowManager.js"></script>
+    <script src="assets/js/clock.js"></script>
+    <script src="assets/js/notepad.js"></script>
+    <script src="assets/js/script.js"></script>
+    
+</body>
+</html>
